@@ -4,7 +4,7 @@
 from pathlib import Path
 import tempfile
 
-import cv2
+
 import streamlit as st
 import json
 from PIL import Image
@@ -196,7 +196,8 @@ elif page == "Object Detection":
                 tmp_path = tmp.name
 
             try:
-
+                
+                import cv2
                 with st.spinner("Detecting garbage objects..."):
 
                     annotated, detections = detect_image(
