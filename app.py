@@ -10,7 +10,7 @@ import json
 from PIL import Image
 
 from src.classification import load_classifier, predict_image
-from src.detection import detect_image
+
 
 
 # ==========================================
@@ -198,6 +198,7 @@ elif page == "Object Detection":
             try:
                 
                 import cv2
+                from src.detection import detect_image
                 with st.spinner("Detecting garbage objects..."):
 
                     annotated, detections = detect_image(
